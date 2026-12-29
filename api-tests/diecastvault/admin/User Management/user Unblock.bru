@@ -1,0 +1,15 @@
+meta {
+  name: user Unblock
+  type: http
+  seq: NaN
+}
+
+patch {
+  url: http://localhost:5000/api/admin/users/YOUR_USER_ID/unblock
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

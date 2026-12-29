@@ -1,0 +1,20 @@
+meta {
+  name: Get All Users
+  type: http
+  seq: NaN
+}
+
+get {
+  url: http://localhost:5000/api/admin/users?page=1&limit=10
+  body: none
+  auth: inherit
+}
+
+params:query {
+  page: 1
+  limit: 10
+}
+
+settings {
+  encodeUrl: true
+}
